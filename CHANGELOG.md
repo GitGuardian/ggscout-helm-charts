@@ -1,3 +1,9 @@
+## ggscout-0.5.27 (2026-12-14)
+
+### Feat
+
+- update schemas and appVersion for GGScout v0.38.0
+
 ## ggscout-0.5.26 (2026-11-27)
 
 ### Feat
